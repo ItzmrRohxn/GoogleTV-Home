@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- How many apps sit in the dock, and how many columns the app grid has. -->
+    <integer name="dock_columns">4</integer>
+
+    <!-- Dock apps, in order. Each entry is matched against the app name shown on the TV
+         (not case sensitive). An exact name wins over a partial one. If an app is not
+         installed, the next apps in the alphabet fill the empty slot. -->
+    <string-array name="dock_apps">
+        <item>YouTube</item>
+        <item>Netflix</item>
+        <item>Prime Video</item>
+        <item>JioHotstar</item>
+    </string-array>
+</resources>
